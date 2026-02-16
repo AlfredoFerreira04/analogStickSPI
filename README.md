@@ -1,0 +1,3 @@
+SPI is a pretty cool communication protocol, went through a few iterations with this one, did a lower level version and another using other frameworks but this version seemed like the best to serve as future ref if I needed, claude was really helpful when it came to commenting the code and helping me diagnose a problem with the linking process.
+
+A quite strange thing happened when playing around with the pico-sdk and freeRTOS this time, for some reason a few weak function symbols like isr_svcall were not being overriden by concrete implementations provided by FreeRTOS, this had to be manually fixed using a hooks file. It was annoying but it finally pushed me over the edge to buy a debugger and learn to use it.
